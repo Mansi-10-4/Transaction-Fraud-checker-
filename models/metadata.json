@@ -1,0 +1,131 @@
+{
+  "best_model": "Random Forest",
+  "feature_names": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount",
+    "amount_zscore",
+    "hour_of_day",
+    "is_night",
+    "user_avg_amount",
+    "amount_deviation",
+    "rolling_mean_amount",
+    "rolling_std_amount",
+    "tx_frequency"
+  ],
+  "metrics": [
+    {
+      "model": "Logistic Regression",
+      "precision": 0.9941860465116279,
+      "recall": 0.9941860465116279,
+      "f1": 0.9941860465116279,
+      "roc_auc": 0.9999994084296411,
+      "confusion_matrix": [
+        [
+          9827,
+          1
+        ],
+        [
+          1,
+          171
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "precision": 1.0,
+      "recall": 0.9767441860465116,
+      "f1": 0.9882352941176471,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          9828,
+          0
+        ],
+        [
+          4,
+          168
+        ]
+      ]
+    },
+    {
+      "model": "XGBoost",
+      "precision": 0.9715909090909091,
+      "recall": 0.9941860465116279,
+      "f1": 0.9827586206896551,
+      "roc_auc": 0.9999905348742559,
+      "confusion_matrix": [
+        [
+          9823,
+          5
+        ],
+        [
+          1,
+          171
+        ]
+      ]
+    },
+    {
+      "model": "LightGBM",
+      "precision": 0.9884393063583815,
+      "recall": 0.9941860465116279,
+      "f1": 0.991304347826087,
+      "roc_auc": 0.9999946758667688,
+      "confusion_matrix": [
+        [
+          9826,
+          2
+        ],
+        [
+          1,
+          171
+        ]
+      ]
+    },
+    {
+      "model": "Isolation Forest",
+      "precision": 0.12903225806451613,
+      "recall": 0.16279069767441862,
+      "f1": 0.14395886889460155,
+      "roc_auc": 0.9433583212652982,
+      "confusion_matrix": [
+        [
+          9639,
+          189
+        ],
+        [
+          144,
+          28
+        ]
+      ]
+    }
+  ],
+  "smote_sampling_strategy": 0.15
+}
